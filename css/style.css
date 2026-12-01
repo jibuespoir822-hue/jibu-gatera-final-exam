@@ -1,0 +1,757 @@
+
+/* ======================================================
+   HABIMANA GATERA - PROFESSIONAL STUDENT WEBSITE
+   Technologies: CSS3 + Bootstrap 5
+   ====================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+
+/* 1. GLOBAL STYLES */
+
+:root {
+    --navy-950: #0b1728;
+    --navy-900: #10243a;
+    --navy-800: #183653;
+
+    --blue-700: #2459c5;
+    --blue-600: #2f6fed;
+    --blue-100: #eaf1ff;
+
+    --ink: #172338;
+    --muted: #718096;
+    --line: #e6ebf2;
+
+    --page: #f3f6fb;
+    --white: #ffffff;
+
+    --shadow: 0 16px 42px rgba(21, 40, 68, .075);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    color: var(--ink);
+
+    background:
+        radial-gradient(
+            circle at 5% 0%,
+            rgba(47, 111, 237, .09),
+            transparent 27rem
+        ),
+        var(--page);
+
+    font-family: 'DM Sans', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+.page-shell {
+    max-width: 1120px;
+}
+
+
+/* 2. HEADER */
+
+.hero-header {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 1.5rem;
+
+    overflow: hidden;
+
+    min-height: 205px;
+    padding: clamp(1.6rem, 5vw, 3.1rem);
+
+    color: var(--white);
+
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 24px;
+
+    background: linear-gradient(
+        118deg,
+        var(--navy-950) 0%,
+        var(--navy-800) 68%,
+        #24528a 100%
+    );
+
+    box-shadow: 0 20px 46px rgba(11, 23, 40, .17);
+}
+
+.hero-header::after {
+    position: absolute;
+    content: '';
+
+    width: 330px;
+    height: 330px;
+
+    top: -190px;
+    right: 90px;
+
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 34px rgba(255,255,255,.025),
+        0 0 0 70px rgba(255,255,255,.02);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.eyebrow,
+.section-label {
+    display: block;
+
+    color: #82adff;
+
+    font-size: .69rem;
+    font-weight: 700;
+
+    letter-spacing: .16em;
+}
+
+.hero-header h1 {
+    margin: .8rem 0 .15rem;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(2rem, 5vw, 3.15rem);
+
+    font-weight: 800;
+    letter-spacing: -.045em;
+}
+
+.hero-subtitle {
+    margin: 0 0 1.1rem;
+
+    color: #d4e2f7;
+    font-size: 1rem;
+}
+
+.hero-identifiers {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    gap: .7rem;
+
+    color: #c5d7ed;
+    font-size: .83rem;
+}
+
+.identifier-divider {
+    color: #6f94c5;
+}
+
+.hero-mark {
+    position: relative;
+    z-index: 1;
+
+    display: grid;
+    flex: 0 0 104px;
+
+    width: 104px;
+    height: 104px;
+
+    place-items: center;
+
+    color: #d6e6ff;
+
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 28px;
+
+    background: rgba(255,255,255,.08);
+
+    font-size: 2.8rem;
+    backdrop-filter: blur(8px);
+}
+
+
+/* 3. MAIN PANELS */
+
+.profile-panel,
+.details-panel,
+.links-panel {
+    height: 100%;
+
+    padding: 1.5rem;
+
+    border: 1px solid rgba(226, 233, 243, .95);
+    border-radius: 20px;
+
+    background: var(--white);
+    box-shadow: var(--shadow);
+}
+
+
+/* 4. PHOTO SECTION */
+
+.profile-panel {
+    color: var(--white);
+
+    background: linear-gradient(
+        155deg,
+        #142b45 0%,
+        #0d1d31 100%
+    );
+
+    border-color: rgba(255,255,255,.06);
+}
+
+.panel-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 1rem;
+    margin-bottom: 1.1rem;
+}
+
+.profile-panel .section-label {
+    color: #8fb7ff;
+}
+
+.panel-title {
+    margin: .35rem 0 0;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 1.45rem;
+
+    font-weight: 800;
+    letter-spacing: -.025em;
+}
+
+.live-indicator {
+    display: inline-flex;
+    align-items: center;
+
+    gap: .4rem;
+    padding: .36rem .65rem;
+
+    color: #c9dcf5;
+
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: 999px;
+
+    font-size: .72rem;
+}
+
+.live-indicator span {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: #55d6a1;
+
+    box-shadow: 0 0 0 4px rgba(85,214,161,.12);
+}
+
+.photo-stage {
+    position: relative;
+
+    height: 330px;
+    overflow: hidden;
+
+    border: 1px solid rgba(255,255,255,.13);
+    border-radius: 15px;
+
+    background: #dfe8f4;
+}
+
+.student-photo {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    cursor: pointer;
+
+    transition: opacity .2s ease;
+}
+
+.photo-overlay {
+    position: absolute;
+
+    right: .75rem;
+    bottom: .75rem;
+    left: .75rem;
+
+    padding: .55rem .75rem;
+
+    color: #fff;
+
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 9px;
+
+    background: rgba(11,23,40,.68);
+
+    font-size: .72rem;
+    text-align: center;
+
+    pointer-events: none;
+    backdrop-filter: blur(5px);
+}
+
+.photo-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: .55rem;
+    margin-top: .9rem;
+}
+
+.photo-controls .btn {
+    padding: .62rem .8rem;
+
+    border-radius: 10px;
+
+    font-size: .82rem;
+    font-weight: 700;
+}
+
+.photo-controls .btn-primary {
+    border-color: var(--blue-600);
+    background: var(--blue-600);
+}
+
+.photo-controls .btn-primary:hover {
+    border-color: #4a83f4;
+    background: #4a83f4;
+}
+
+.photo-counter {
+    color: #c5d7ed;
+
+    font-size: .75rem;
+    white-space: nowrap;
+}
+
+.photo-caption {
+    margin-top: .75rem;
+
+    color: #aabbd0;
+    font-size: .73rem;
+
+    text-align: center;
+}
+
+.photo-caption code {
+    color: #d1e2ff;
+}
+
+
+/* 5. PERSONAL DETAILS */
+
+.details-panel {
+    padding: 1.7rem;
+}
+
+.details-panel .section-label,
+.links-panel .section-label {
+    color: var(--blue-700);
+}
+
+.details-panel .panel-title {
+    margin-bottom: 1.2rem;
+    color: var(--navy-950);
+}
+
+.details-list {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: .1rem 1.5rem;
+}
+
+.detail-item {
+    display: flex;
+
+    min-width: 0;
+
+    align-items: center;
+
+    gap: .8rem;
+    padding: .78rem 0;
+
+    border-bottom: 1px solid var(--line);
+}
+
+.detail-icon {
+    display: grid;
+
+    flex: 0 0 38px;
+
+    width: 38px;
+    height: 38px;
+
+    place-items: center;
+
+    color: var(--blue-700);
+
+    border-radius: 11px;
+    background: var(--blue-100);
+
+    font-size: 1rem;
+}
+
+.detail-item div {
+    min-width: 0;
+}
+
+.detail-item small {
+    display: block;
+
+    margin-bottom: .16rem;
+
+    color: var(--muted);
+    font-size: .7rem;
+}
+
+.detail-item strong,
+.detail-item a {
+    display: block;
+
+    overflow-wrap: anywhere;
+
+    color: var(--ink);
+    font-size: .84rem;
+
+    font-weight: 700;
+}
+
+.detail-item a {
+    color: var(--blue-700);
+}
+
+.detail-item a:hover {
+    text-decoration: underline;
+}
+
+
+/* 6. GITHUB PROFILE */
+
+.github-profile {
+    display: flex;
+    align-items: center;
+
+    gap: .7rem;
+    margin-top: 1rem;
+
+    padding: .85rem 1rem;
+
+    color: #17449a;
+
+    border: 1px solid #dbe7ff;
+    border-radius: 11px;
+
+    background: #f4f7ff;
+
+    font-size: .83rem;
+    font-weight: 700;
+
+    transition: .2s ease;
+}
+
+.github-profile:hover {
+    color: #10377f;
+
+    border-color: #a9c3fb;
+    background: #edf3ff;
+}
+
+.github-profile > i:first-child {
+    font-size: 1.15rem;
+}
+
+
+/* 7. WEBSITE LINK CARDS */
+
+.links-panel {
+    padding: 1.55rem;
+}
+
+.links-heading {
+    display: flex;
+    align-items: center;
+
+    gap: .85rem;
+}
+
+.links-icon {
+    display: grid;
+
+    flex: 0 0 48px;
+
+    width: 48px;
+    height: 48px;
+
+    place-items: center;
+
+    border-radius: 14px;
+    font-size: 1.35rem;
+}
+
+.personal-icon {
+    color: #2358bd;
+    background: #eaf1ff;
+}
+
+.organisation-icon {
+    color: #087e78;
+    background: #e5f7f4;
+}
+
+.links-heading h2 {
+    margin: .25rem 0 0;
+
+    color: var(--navy-950);
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 1.14rem;
+
+    font-weight: 800;
+    letter-spacing: -.02em;
+}
+
+.links-intro {
+    margin: .85rem 0 1rem;
+
+    color: var(--muted);
+    font-size: .81rem;
+}
+
+.hosting-link {
+    display: flex;
+    align-items: center;
+
+    gap: .8rem;
+    margin-top: .65rem;
+
+    padding: .78rem .85rem;
+
+    color: var(--ink);
+
+    border: 1px solid var(--line);
+    border-radius: 12px;
+
+    background: #fbfcfe;
+
+    transition:
+        transform .18s ease,
+        border-color .18s ease,
+        background .18s ease;
+}
+
+.hosting-link:hover {
+    transform: translateY(-2px);
+
+    color: var(--ink);
+
+    border-color: #b8cdf7;
+    background: #f5f8ff;
+}
+
+.platform-logo {
+    display: grid;
+
+    flex: 0 0 38px;
+
+    width: 38px;
+    height: 38px;
+
+    place-items: center;
+
+    border-radius: 10px;
+    font-size: 1.05rem;
+}
+
+.github-logo {
+    color: #fff;
+    background: #182538;
+}
+
+.netlify-logo {
+    color: #087f8c;
+    background: #e1f7f7;
+}
+
+.hosting-copy {
+    display: flex;
+
+    min-width: 0;
+    flex-direction: column;
+
+    gap: .1rem;
+}
+
+.hosting-copy strong {
+    font-size: .83rem;
+}
+
+.hosting-copy small {
+    color: var(--muted);
+    font-size: .7rem;
+}
+
+.link-arrow {
+    margin-left: auto;
+    color: #8392a7;
+    font-size: .9rem;
+}
+
+.link-note {
+    margin: .8rem 0 0;
+
+    color: #7a8799;
+    font-size: .7rem;
+
+    line-height: 1.5;
+}
+
+
+/* 8. FOOTER */
+
+.page-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 1rem;
+
+    padding: 1.25rem 1.5rem;
+
+    color: #e4edfa;
+
+    border-radius: 16px;
+    background: var(--navy-950);
+}
+
+.page-footer strong,
+.page-footer small {
+    display: block;
+}
+
+.page-footer strong {
+    font-size: .82rem;
+}
+
+.page-footer small {
+    margin-top: .2rem;
+
+    color: #9fb2cb;
+    font-size: .72rem;
+}
+
+.footer-year {
+    color: #9fb2cb;
+    font-size: .78rem;
+}
+
+
+/* 9. TABLET RESPONSIVENESS */
+
+@media (max-width: 767.98px) {
+
+    .hero-header {
+        min-height: 0;
+        border-radius: 19px;
+    }
+
+    .hero-mark {
+        flex-basis: 72px;
+
+        width: 72px;
+        height: 72px;
+
+        border-radius: 20px;
+        font-size: 2rem;
+    }
+
+    .photo-stage {
+        height: 310px;
+    }
+}
+
+
+/* 10. MOBILE RESPONSIVENESS */
+
+@media (max-width: 575.98px) {
+
+    .page-shell {
+        padding-right: 1rem;
+        padding-left: 1rem;
+    }
+
+    .hero-header {
+        padding: 1.5rem 1.2rem;
+    }
+
+    .hero-header h1 {
+        font-size: 1.9rem;
+    }
+
+    .hero-mark {
+        display: none;
+    }
+
+    .hero-identifiers {
+        display: grid;
+        gap: .35rem;
+        font-size: .75rem;
+    }
+
+    .identifier-divider {
+        display: none;
+    }
+
+    .profile-panel,
+    .details-panel,
+    .links-panel {
+        padding: 1.15rem;
+        border-radius: 16px;
+    }
+
+    .photo-stage {
+        height: 285px;
+    }
+
+    .photo-controls .btn {
+        padding: .58rem .65rem;
+        font-size: .75rem;
+    }
+
+    .details-list {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-item {
+        padding: .65rem 0;
+    }
+
+    .page-footer {
+        padding: 1rem;
+    }
+
+}
