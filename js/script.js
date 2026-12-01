@@ -1,9 +1,4 @@
 
-/* ===================================================
-   HABIMANA GATERA - PHOTO SWITCHING JAVASCRIPT
-   =================================================== */
-
-// List of student photographs
 const photos = [
     "assets/images/photo1.jpg",
     "assets/images/photo2.jpg"
